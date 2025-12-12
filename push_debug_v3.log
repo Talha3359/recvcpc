@@ -1,0 +1,28 @@
+POST git-receive-pack (162748 bytes)
+remote: error: GH013: Repository rule violations found for refs/heads/main.        
+remote: 
+remote: - GITHUB PUSH PROTECTION        
+remote:   —————————————————————————————————————————        
+remote:     Resolve the following violations before pushing again        
+remote: 
+remote:     - Push cannot contain secrets        
+remote: 
+remote:             
+remote:      (?) Learn how to resolve a blocked push        
+remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push        
+remote:             
+remote:             
+remote:       —— Stripe Test API Secret Key ————————————————————————        
+remote:        locations:        
+remote:          - commit: 5412da3dfa015a9f7ccd46a21d8dc06d05c33630        
+remote:            path: scripts/update-env.js:7        
+remote:             
+remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+remote:        https://github.com/Talha3359/recvcpc/security/secret-scanning/unblock-secret/36lNjta7PQeZLZa4XhWNPCLwPjX        
+remote:             
+remote: 
+remote: 
+Pushing to https://github.com/Talha3359/recvcpc.git
+To https://github.com/Talha3359/recvcpc.git
+ ! [remote rejected] main -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/Talha3359/recvcpc.git'
